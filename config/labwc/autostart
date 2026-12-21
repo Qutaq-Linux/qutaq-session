@@ -1,0 +1,5 @@
+qutaq-panel &
+qutaq-launcher &
+qutaq-notify &
+pcmanfm-qt --desktop &
+sleep 1

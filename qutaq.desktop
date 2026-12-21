@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Qutaq Desktop
+Name[ru]=Рабочий стол Qutaq
+Name[uk]=Стільниця Qutaq
+Comment=Qutaq Wayland Desktop Environment
+Comment[ru]=Графическое окружение Qutaq
+Comment[uk]=Графічне середовище Qutaq
+Exec=/usr/bin/start-qutaq
+TryExec=/usr/bin/start-qutaq
+Type=Application

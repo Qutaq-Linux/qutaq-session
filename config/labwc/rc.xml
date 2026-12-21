@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<labwc_config>
+  <theme>
+    <name>Matcha-sea</name>
+    <maximizedDecoration>none</maximizedDecoration>
+    <titlebar>
+      <layout>close,iconify,max:</layout>
+    </titlebar>
+  </theme>
+  <keyboard>
+    <default />
+    <keybind key="Super_L" onRelease="yes">
+      <action name="Execute" command="qutaq-dash --toggle" />
+    </keybind>
+    <keybind key="Alt_L" onRelease="yes">
+      <action name="Execute" command="qutaq-dash --hud" />
+    </keybind>
+  </keyboard>
+  <desktops number="4" popupTime="0" prefix="workspace" />
+</labwc_config>

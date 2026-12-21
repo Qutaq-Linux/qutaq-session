@@ -1,0 +1,17 @@
+#!/bin/bash
+
+export XDG_CURRENT_DESKTOP=Qutaq
+export XDG_SESSION_DESKTOP=qutaq
+export DESKTOP_SESSION=qutaq
+export XDG_SESSION_TYPE=wayland
+
+CONFIG_DIR="$HOME/.config/qutaq/labwc"
+DEFAULT_DIR="/usr/share/qutaq/labwc"
+
+mkdir -p "$CONFIG_DIR"
+
+if [ -d "$DEFAULT_DIR" ]; then
+    cp -rn "$DEFAULT_DIR/." "$CONFIG_DIR/"
+fi
+
+exec labwc --config-dir "$CONFIG_DIR"
